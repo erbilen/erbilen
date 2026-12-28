@@ -1,4 +1,4 @@
-<img src="./banner.svg" alt="erbilen — full-stack geliştirici, ELVN Techs kurucu ortağı" width="100%">
+<img src="./banner.svg?v=2" alt="erbilen — full-stack geliştirici, ELVN Techs kurucu ortağı" width="100%">
 
 <div align="center">
 
