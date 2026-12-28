@@ -4,7 +4,7 @@
 
 <a href="https://elevn.tech"><img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=2400&pause=900&color=006CFF&center=true&vCenter=true&width=620&lines=Web+siteleri+%C2%B7+mobil+uygulamalar+%C2%B7+paneller;Fikrini+al%C4%B1r%2C+yay%C4%B1na+%C3%A7%C4%B1kar%C4%B1r%C4%B1z.;Her+zaman+1+numara+i%C3%A7in+oynuyoruz." alt="Yazı animasyonu"></a>
 
-**Merhaba, ben Halil İbrahim.** İzmir'de web siteleri, mobil uygulamalar ve işletmelere özel paneller geliştiriyorum.<br>
+**Merhaba, ben Halil.** İstanbul'da web siteleri, mobil uygulamalar ve işletmelere özel paneller geliştiriyorum.<br>
 [**ELVN Techs**](https://elevn.tech)'in kurucu ortağıyım. Her zaman 1 numara için oynuyoruz.
 
 [![elevn.tech](https://img.shields.io/badge/elevn.tech-006CFF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://elevn.tech)

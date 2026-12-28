@@ -38,7 +38,7 @@
 <rect class="grid" width="1280" height="400" fill="url(#g)"/>
 <rect class="scan" y="-60" width="1280" height="60" fill="url(#sc)"/>
 <circle class="glow" cx="1075" cy="200" r="360" fill="url(#rg)"/>
-<text class="tag" x="80" y="104">İZMİR</text>
+<text class="tag" x="80" y="104">İSTANBUL</text>
 <text class="h1" x="76" y="222"><tspan class="lt" style="animation-delay:0.45s">e</tspan><tspan class="lt" style="animation-delay:0.52s">r</tspan><tspan class="lt" style="animation-delay:0.59s">b</tspan><tspan class="lt" style="animation-delay:0.66s">i</tspan><tspan class="lt" style="animation-delay:0.73s">l</tspan><tspan class="lt" style="animation-delay:0.80s">e</tspan><tspan class="lt" style="animation-delay:0.87s">n</tspan></text>
 <circle class="dot" cx="529" cy="212" r="13"/>
 <text class="sub" x="80" y="282" style="animation-delay:1.25s">Web, mobil ve panel yazılımları geliştiriyorum.</text>
